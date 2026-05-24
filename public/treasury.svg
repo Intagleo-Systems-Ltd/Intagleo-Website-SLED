@@ -1,0 +1,208 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 440">
+  <defs>
+    <mask id="treasury">
+
+      <!-- STEPS (3 tiers, full width) -->
+      <rect x="40"  y="408" width="1360" height="16" fill="white"/>
+      <rect x="60"  y="392" width="1320" height="16" fill="white"/>
+      <rect x="80"  y="376" width="1280" height="16" fill="white"/>
+
+      <!-- MAIN BODY -->
+      <rect x="60" y="210" width="1320" height="166" fill="white"/>
+
+      <!-- ATTIC (floor above columns) -->
+      <rect x="60" y="178" width="1320" height="34" fill="white"/>
+
+      <!-- CORNICE -->
+      <rect x="54" y="162" width="1332" height="18" fill="white"/>
+      <!-- Cornice notches -->
+      <rect x="62"   y="162" width="8" height="10" fill="black"/>
+      <rect x="78"   y="162" width="8" height="10" fill="black"/>
+      <rect x="94"   y="162" width="8" height="10" fill="black"/>
+      <rect x="110"  y="162" width="8" height="10" fill="black"/>
+      <rect x="126"  y="162" width="8" height="10" fill="black"/>
+      <rect x="142"  y="162" width="8" height="10" fill="black"/>
+      <rect x="158"  y="162" width="8" height="10" fill="black"/>
+      <rect x="174"  y="162" width="8" height="10" fill="black"/>
+      <rect x="190"  y="162" width="8" height="10" fill="black"/>
+      <rect x="206"  y="162" width="8" height="10" fill="black"/>
+      <rect x="222"  y="162" width="8" height="10" fill="black"/>
+      <rect x="238"  y="162" width="8" height="10" fill="black"/>
+      <rect x="254"  y="162" width="8" height="10" fill="black"/>
+      <rect x="270"  y="162" width="8" height="10" fill="black"/>
+      <rect x="286"  y="162" width="8" height="10" fill="black"/>
+      <rect x="302"  y="162" width="8" height="10" fill="black"/>
+      <rect x="318"  y="162" width="8" height="10" fill="black"/>
+      <rect x="334"  y="162" width="8" height="10" fill="black"/>
+      <rect x="350"  y="162" width="8" height="10" fill="black"/>
+      <rect x="366"  y="162" width="8" height="10" fill="black"/>
+      <rect x="382"  y="162" width="8" height="10" fill="black"/>
+      <rect x="398"  y="162" width="8" height="10" fill="black"/>
+      <rect x="414"  y="162" width="8" height="10" fill="black"/>
+      <rect x="430"  y="162" width="8" height="10" fill="black"/>
+      <rect x="446"  y="162" width="8" height="10" fill="black"/>
+      <rect x="462"  y="162" width="8" height="10" fill="black"/>
+      <rect x="478"  y="162" width="8" height="10" fill="black"/>
+      <rect x="494"  y="162" width="8" height="10" fill="black"/>
+      <rect x="510"  y="162" width="8" height="10" fill="black"/>
+      <rect x="526"  y="162" width="8" height="10" fill="black"/>
+      <rect x="542"  y="162" width="8" height="10" fill="black"/>
+      <rect x="558"  y="162" width="8" height="10" fill="black"/>
+      <rect x="574"  y="162" width="8" height="10" fill="black"/>
+      <rect x="590"  y="162" width="8" height="10" fill="black"/>
+      <rect x="606"  y="162" width="8" height="10" fill="black"/>
+      <rect x="622"  y="162" width="8" height="10" fill="black"/>
+      <rect x="638"  y="162" width="8" height="10" fill="black"/>
+      <rect x="654"  y="162" width="8" height="10" fill="black"/>
+      <rect x="670"  y="162" width="8" height="10" fill="black"/>
+      <rect x="686"  y="162" width="8" height="10" fill="black"/>
+      <rect x="702"  y="162" width="8" height="10" fill="black"/>
+      <rect x="718"  y="162" width="8" height="10" fill="black"/>
+      <rect x="734"  y="162" width="8" height="10" fill="black"/>
+      <rect x="750"  y="162" width="8" height="10" fill="black"/>
+      <rect x="766"  y="162" width="8" height="10" fill="black"/>
+      <rect x="782"  y="162" width="8" height="10" fill="black"/>
+      <rect x="798"  y="162" width="8" height="10" fill="black"/>
+      <rect x="814"  y="162" width="8" height="10" fill="black"/>
+      <rect x="830"  y="162" width="8" height="10" fill="black"/>
+      <rect x="846"  y="162" width="8" height="10" fill="black"/>
+      <rect x="862"  y="162" width="8" height="10" fill="black"/>
+      <rect x="878"  y="162" width="8" height="10" fill="black"/>
+      <rect x="894"  y="162" width="8" height="10" fill="black"/>
+      <rect x="910"  y="162" width="8" height="10" fill="black"/>
+      <rect x="926"  y="162" width="8" height="10" fill="black"/>
+      <rect x="942"  y="162" width="8" height="10" fill="black"/>
+      <rect x="958"  y="162" width="8" height="10" fill="black"/>
+      <rect x="974"  y="162" width="8" height="10" fill="black"/>
+      <rect x="990"  y="162" width="8" height="10" fill="black"/>
+      <rect x="1006" y="162" width="8" height="10" fill="black"/>
+      <rect x="1022" y="162" width="8" height="10" fill="black"/>
+      <rect x="1038" y="162" width="8" height="10" fill="black"/>
+      <rect x="1054" y="162" width="8" height="10" fill="black"/>
+      <rect x="1070" y="162" width="8" height="10" fill="black"/>
+      <rect x="1086" y="162" width="8" height="10" fill="black"/>
+      <rect x="1102" y="162" width="8" height="10" fill="black"/>
+      <rect x="1118" y="162" width="8" height="10" fill="black"/>
+      <rect x="1134" y="162" width="8" height="10" fill="black"/>
+      <rect x="1150" y="162" width="8" height="10" fill="black"/>
+      <rect x="1166" y="162" width="8" height="10" fill="black"/>
+      <rect x="1182" y="162" width="8" height="10" fill="black"/>
+      <rect x="1198" y="162" width="8" height="10" fill="black"/>
+      <rect x="1214" y="162" width="8" height="10" fill="black"/>
+      <rect x="1230" y="162" width="8" height="10" fill="black"/>
+      <rect x="1246" y="162" width="8" height="10" fill="black"/>
+      <rect x="1262" y="162" width="8" height="10" fill="black"/>
+      <rect x="1278" y="162" width="8" height="10" fill="black"/>
+      <rect x="1294" y="162" width="8" height="10" fill="black"/>
+      <rect x="1310" y="162" width="8" height="10" fill="black"/>
+      <rect x="1326" y="162" width="8" height="10" fill="black"/>
+      <rect x="1342" y="162" width="8" height="10" fill="black"/>
+      <rect x="1358" y="162" width="8" height="10" fill="black"/>
+
+      <!-- LEFT END PAVILION (slightly taller) -->
+      <rect x="60"  y="140" width="180" height="72" fill="white"/>
+      <rect x="54"  y="124" width="192" height="18" fill="white"/>
+      <!-- Left pavilion pediment -->
+      <polygon points="54,124 246,124 150,96" fill="white"/>
+      <!-- Left pavilion columns (5) -->
+      <rect x="74"  y="210" width="14" height="166" fill="white"/>
+      <rect x="115" y="210" width="14" height="166" fill="white"/>
+      <rect x="156" y="210" width="14" height="166" fill="white"/>
+      <rect x="197" y="210" width="14" height="166" fill="white"/>
+      <rect x="224" y="210" width="14" height="166" fill="white"/>
+      <!-- Left pavilion arched windows -->
+      <path d="M80,376 L80,300 A24,24 0 0 1 128,300 L128,376 Z" fill="black"/>
+      <path d="M160,376 L160,300 A24,24 0 0 1 208,300 L208,376 Z" fill="black"/>
+      <!-- Left attic windows -->
+      <rect x="88"  y="184" width="32" height="20" fill="black"/>
+      <rect x="168" y="184" width="32" height="20" fill="black"/>
+
+      <!-- RIGHT END PAVILION (mirror) -->
+      <rect x="1200" y="140" width="180" height="72" fill="white"/>
+      <rect x="1194" y="124" width="192" height="18" fill="white"/>
+      <polygon points="1194,124 1386,124 1290,96" fill="white"/>
+      <!-- Right pavilion columns (5) -->
+      <rect x="1202" y="210" width="14" height="166" fill="white"/>
+      <rect x="1229" y="210" width="14" height="166" fill="white"/>
+      <rect x="1270" y="210" width="14" height="166" fill="white"/>
+      <rect x="1311" y="210" width="14" height="166" fill="white"/>
+      <rect x="1352" y="210" width="14" height="166" fill="white"/>
+      <!-- Right pavilion arched windows -->
+      <path d="M1232,376 L1232,300 A24,24 0 0 1 1280,300 L1280,376 Z" fill="black"/>
+      <path d="M1312,376 L1312,300 A24,24 0 0 1 1360,300 L1360,376 Z" fill="black"/>
+      <!-- Right attic windows -->
+      <rect x="1240" y="184" width="32" height="20" fill="black"/>
+      <rect x="1320" y="184" width="32" height="20" fill="black"/>
+
+      <!-- COLONNADE — 30 columns across the main span -->
+      <!-- Col spacing: (1200-240)/30 = 32px center-to-center, col width 12px -->
+      <rect x="244"  y="210" width="12" height="166" fill="white"/>
+      <rect x="276"  y="210" width="12" height="166" fill="white"/>
+      <rect x="308"  y="210" width="12" height="166" fill="white"/>
+      <rect x="340"  y="210" width="12" height="166" fill="white"/>
+      <rect x="372"  y="210" width="12" height="166" fill="white"/>
+      <rect x="404"  y="210" width="12" height="166" fill="white"/>
+      <rect x="436"  y="210" width="12" height="166" fill="white"/>
+      <rect x="468"  y="210" width="12" height="166" fill="white"/>
+      <rect x="500"  y="210" width="12" height="166" fill="white"/>
+      <rect x="532"  y="210" width="12" height="166" fill="white"/>
+      <rect x="564"  y="210" width="12" height="166" fill="white"/>
+      <rect x="596"  y="210" width="12" height="166" fill="white"/>
+      <rect x="628"  y="210" width="12" height="166" fill="white"/>
+      <rect x="660"  y="210" width="12" height="166" fill="white"/>
+      <rect x="692"  y="210" width="12" height="166" fill="white"/>
+      <rect x="724"  y="210" width="12" height="166" fill="white"/>
+      <rect x="756"  y="210" width="12" height="166" fill="white"/>
+      <rect x="788"  y="210" width="12" height="166" fill="white"/>
+      <rect x="820"  y="210" width="12" height="166" fill="white"/>
+      <rect x="852"  y="210" width="12" height="166" fill="white"/>
+      <rect x="884"  y="210" width="12" height="166" fill="white"/>
+      <rect x="916"  y="210" width="12" height="166" fill="white"/>
+      <rect x="948"  y="210" width="12" height="166" fill="white"/>
+      <rect x="980"  y="210" width="12" height="166" fill="white"/>
+      <rect x="1012" y="210" width="12" height="166" fill="white"/>
+      <rect x="1044" y="210" width="12" height="166" fill="white"/>
+      <rect x="1076" y="210" width="12" height="166" fill="white"/>
+      <rect x="1108" y="210" width="12" height="166" fill="white"/>
+      <rect x="1140" y="210" width="12" height="166" fill="white"/>
+      <rect x="1172" y="210" width="12" height="166" fill="white"/>
+
+      <!-- ARCHED WINDOWS between columns (main body, every other bay) -->
+      <path d="M258,376 L258,296 A16,16 0 0 1 290,296 L290,376 Z" fill="black"/>
+      <path d="M322,376 L322,296 A16,16 0 0 1 354,296 L354,376 Z" fill="black"/>
+      <path d="M386,376 L386,296 A16,16 0 0 1 418,296 L418,376 Z" fill="black"/>
+      <path d="M450,376 L450,296 A16,16 0 0 1 482,296 L482,376 Z" fill="black"/>
+      <path d="M514,376 L514,296 A16,16 0 0 1 546,296 L546,376 Z" fill="black"/>
+      <path d="M578,376 L578,296 A16,16 0 0 1 610,296 L610,376 Z" fill="black"/>
+      <path d="M642,376 L642,296 A16,16 0 0 1 674,296 L674,376 Z" fill="black"/>
+      <path d="M706,376 L706,296 A16,16 0 0 1 738,296 L738,376 Z" fill="black"/>
+      <path d="M770,376 L770,296 A16,16 0 0 1 802,296 L802,376 Z" fill="black"/>
+      <path d="M834,376 L834,296 A16,16 0 0 1 866,296 L866,376 Z" fill="black"/>
+      <path d="M898,376 L898,296 A16,16 0 0 1 930,296 L930,376 Z" fill="black"/>
+      <path d="M962,376 L962,296 A16,16 0 0 1 994,296 L994,376 Z" fill="black"/>
+      <path d="M1026,376 L1026,296 A16,16 0 0 1 1058,296 L1058,376 Z" fill="black"/>
+      <path d="M1090,376 L1090,296 A16,16 0 0 1 1122,296 L1122,376 Z" fill="black"/>
+      <path d="M1154,376 L1154,296 A16,16 0 0 1 1186,296 L1186,376 Z" fill="black"/>
+
+      <!-- ATTIC WINDOWS between columns -->
+      <rect x="262"  y="184" width="28" height="18" fill="black"/>
+      <rect x="326"  y="184" width="28" height="18" fill="black"/>
+      <rect x="390"  y="184" width="28" height="18" fill="black"/>
+      <rect x="454"  y="184" width="28" height="18" fill="black"/>
+      <rect x="518"  y="184" width="28" height="18" fill="black"/>
+      <rect x="582"  y="184" width="28" height="18" fill="black"/>
+      <rect x="646"  y="184" width="28" height="18" fill="black"/>
+      <rect x="710"  y="184" width="28" height="18" fill="black"/>
+      <rect x="774"  y="184" width="28" height="18" fill="black"/>
+      <rect x="838"  y="184" width="28" height="18" fill="black"/>
+      <rect x="902"  y="184" width="28" height="18" fill="black"/>
+      <rect x="966"  y="184" width="28" height="18" fill="black"/>
+      <rect x="1030" y="184" width="28" height="18" fill="black"/>
+      <rect x="1094" y="184" width="28" height="18" fill="black"/>
+      <rect x="1158" y="184" width="28" height="18" fill="black"/>
+
+    </mask>
+  </defs>
+
+  <rect width="1440" height="440" fill="rgba(255,255,255,0.28)" mask="url(#treasury)"/>
+</svg>
